@@ -251,7 +251,7 @@ _By Koumei Kyuushou_
 
 <div align="center">
 
-# 外部素材
+# 外部素材声明
 
 </div>
 

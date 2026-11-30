@@ -18,12 +18,12 @@
 <p align="center">
   <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/stable4.2.1">
     <img
-      src="https://img.shields.io/badge/stable-v4.2.1-3F7ED4?style=for-the-badge"
+      src="https://img.shields.io/badge/stable-4.2.1 | 14.2.x-3F7ED4?style=for-the-badge"
     />
   </a>
   <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/dev5.0.0e">
     <img
-      src="https://img.shields.io/badge/dev(new)-v5.0.0E-FFCB33?style=for-the-badge"
+      src="https://img.shields.io/badge/dev-5.0.0 E | beta 15.0-FFCB33?style=for-the-badge"
     />
   </a>
     <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/issues">

@@ -56,7 +56,7 @@
 
   # 🏷️ 最新資訊
 
-   ![news](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/news/261124/news_261124_tc.png)
+   ![news](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/news/1151205/news_1151205_tw.png)
   
   # ⚠️ 使用前請閱讀並瞭解
 

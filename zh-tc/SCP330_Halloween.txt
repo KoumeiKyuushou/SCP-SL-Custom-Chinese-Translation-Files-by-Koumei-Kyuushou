@@ -19,7 +19,7 @@
 \n\n\n\n\n<size=200%><color=#ab99bf>\uf54c</color><color=#FFFFFF> | 化身<color=#ab99bf><b>棉花糖人</b></color>\uf017 15 <b>秒</b></size>
 <color=#f47fff>🍓 <b>粉色糖果</b> 🍬</color>
 \n\n\n<size=75%><color=#f47fff>草莓的香氣就和它外表一樣柔和</color></size>
-\n\n\n\n\n<size=200%><color=#FFFFFF>\uf164 | 美味\n\uf164 | 其中的美味是非常的美味\n\uf164 | 好評如潮\n\uf164 | 好吃到爆\n</color>
+\n\n\n\n\n<size=200%><color=#FFFFFF><b>- 數 據 刪 除 -</b></color>
 <color=orange><b>🍊 橘色糖果 🍬</b></color>
 \n\n\n<size=75%><color=orange>這顆柑橘香味的糖果散發出誘人的光澤
 \n\n\n\n\n<size=200%><color=orange>\uf0eb</color><color=#FFFFFF> | 成為世界上最閃耀之人，\uf017 20 <b>秒</size>

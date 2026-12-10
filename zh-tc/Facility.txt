@@ -29,7 +29,7 @@ ALPHA核彈頭已關閉
 \n<size=80%>\uf0c1\n已連線</size>
 你以科學家的身份逃離了設施，並加入了機動特遣隊
 你以D級人員的身份逃離了設施，並加入了混沌分裂者
-YOU ARE
+<b>你 是</b>
 逃離耗時 : [escape_minutes] 分 [escape_seconds] 秒。
 等候 [time] 秒後您可以再次使用 [item]
 ㅤ

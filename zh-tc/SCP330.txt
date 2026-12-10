@@ -19,7 +19,7 @@
 \n\n\n\n\n<size=200%><color=#55da09>\uf3ed</color><color=#FFFFFF> | 給予 </color><color=#55da09>30 AHP</color></size>
 <color=#f47fff>🍓 <b>粉色糖果</b> 🍬</color>
 \n\n\n<size=75%><color=#f47fff>草莓的香氣就和它外表一樣柔和</color></size>
-\n\n\n\n\n<size=200%><color=#FFFFFF>\uf164 | 美味\n\uf164 | 其中的美味是非常的美味\n\uf164 | 好評如潮\n\uf164 | 好吃到爆\n</color>
+\n\n\n\n\n<size=200%><color=#FFFFFF><b>- 數 據 刪 除 -</b></color>
 <color=orange>🍊 <b>橘色糖果</b> 🍬</color>
 <color=#FFFFFF>
 <color=#FFFFFF>👻 <b>白色糖果</b> 🍬</color>

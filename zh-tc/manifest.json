@@ -1,23 +1,23 @@
 {
-	"Name": "繁體中文（台灣）// DEV 5.0.0 F",
+	"Name": "简体中文 // DEV 5.0.0 G",
 	"Authors": [
 		"Tychus_骁奕",
 		"美味水H2O Delicious",
         "Koumei Kyuushou"
-		
+
 	],
 	"InterfaceLocales": [
-		"zh-TW",
-		"zh-Hant",
+		"zh-CN",
+		"zh-Hans",
 		"zh"
 	],
 	"SystemLocales": [
-		"zh-TW",
-		"zh-HK",
-		"zh-MO",
-		"zh-Hant"
+		"zh-CN",
+		"zh-SG",
+		"zh-Hans",
+		"zh"
 	],
 	"ForcedFontOrder": [
-		"NotoSansCJKtc-RegularDynamic"
+		"NotoSansCJKsc-RegularDynamic"
 	]
 }

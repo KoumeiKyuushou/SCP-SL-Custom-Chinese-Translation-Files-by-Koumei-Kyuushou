@@ -16,14 +16,14 @@
  [![Tencent QQ](https://img.shields.io/badge/Tencent_QQ-%2312B7F5.svg?style=for-the-badge&logo=qq&logoColor=white)](https://qun.qq.com/universal-share/share?ac=1&authKey=sESt9q243y20c8HCe7x2lA%2F8N18Sy4dqfLuYVmY5V7ZUD2GjzQKJfo7K2lcjw5w2&busi_data=eyJncm91cENvZGUiOiI3MzkzMzc2MjciLCJ0b2tlbiI6IjExVlpja00vRjF2ZzR2STA1OTJsZ09Hcm0wSTBUMVVMV0VoNzQzcmdIKzAwdktYZG1QOG02RTI0SlJXV1BPckEiLCJ1aW4iOiIyOTYwNTI0Mjk0In0%3D&data=zBhqE383XJ5UNd1oGxbOdCqattuMTg6_J5dzusr4v8UnoQ8PEKTP3ZcdYaf_GtrfJ7QlpMNoXl5qSt8u5h6_5w&svctype=4&tempid=h5_group_info)
 
 <p align="center">
-  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/stable4.2.1">
+  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/stable4.2.2">
     <img
-      src="https://img.shields.io/badge/stable-4.2.1 | 14.2.x-3F7ED4?style=for-the-badge"
+      src="https://img.shields.io/badge/stable-4.2.2 | 14.2.x-3F7ED4?style=for-the-badge"
     />
   </a>
-  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/dev5.0.0f">
+  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/dev5.0.0g">
     <img
-      src="https://img.shields.io/badge/dev-5.0.0 F | beta 15.0-FFCB33?style=for-the-badge"
+      src="https://img.shields.io/badge/dev-5.0.0 G | beta 15.0-FFCB33?style=for-the-badge"
     />
   </a>
     <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/issues">
@@ -202,9 +202,9 @@
 
 # ⬇️ 下載繁體中文版本
   
-   [**STABLE 4.2.1 - 14.2.x**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/stable4.2.1/zh_tc_bykoumei_4.2.1_14.2.x.zip)
+   [**STABLE 4.2.2 - 14.2.x**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/stable4.2.2/zh_tc_bykoumei_4.2.2_14.2.x.zip)
 
-   [**DEV 5.0.0 F - Bata 15.0**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/dev5.0.0f/zh_tc_bykoumei_dev5.0.0f_b15.0.zip)
+   [**DEV 5.0.0 G - Bata 15.0**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/dev5.0.0g/zh_tc_bykoumei_dev5.0.0g_b15.0.zip)
 
 <br>
 
@@ -216,23 +216,27 @@
 
 </div>
 
-<img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/ainime/%40tartea_tartar_tartea%EF%BC%88%E3%81%9F%E3%82%8B%E3%81%A6%E3%81%83%EF%BC%89_%23%E6%9D%B1%E6%96%B9Project%20%23%E6%9C%AC%E5%B1%85%E5%B0%8F%E9%88%B4.jpg" align="left" width="400" hspace="15" vspace="5" alt="@tartea_tartar_tartea（たるてぃ）_#東方Project #本居小鈴.jpg">
+<img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/ainime/%40nanaironokabi_%E3%81%AA%E3%81%AA%E3%81%84%E3%82%8D%E3%81%AE%E3%81%8B%E3%81%B3_%E5%8F%B0%E9%A2%A8%E4%B8%80%E9%81%8E_2026%E5%B9%B45%E6%9C%8810%E6%97%A5_X.jpg" align="left" width="400" hspace="15" vspace="5" alt="@nanaironokabi_なないろのかび_台風一過_2026年5月10日_X">
 
 圖片繪師
-[tartea（たるてぃ）](https://x.com/tartea_tartar)
+[なないろのかび](https://x.com/nanaironokabi)
 
 圖片來源
-https://x.com/tartea_tartar/status/2087165752717820241
+https://x.com/nanaironokabi/status/2053402156733243837
 
 侵刪
 
 ----------------------------------------------
 
+<br><br><br>
+
+<div align="center">
+
 **貢獻者**
 
 [![Contributors](https://contrib.rocks/image?repo=KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou)](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/graphs/contributors)
 
-_04/12/26_  
+_10/12/26_  
 _By Koumei Kyuushou_
 
 <br clear="all" />

@@ -29,7 +29,7 @@ ALPHA核弹头已禁用
 \n<size=80%>\uf0c1\n已连接</size>
 你作为科学家逃离了设施，并加入了机动特遣队
 你作为D级人员逃离了设施，并加入了混沌分裂者
-YOU ARE
+<b>你 是</b>
 逃离耗时 : [escape_minutes] 分 [escape_seconds] 秒
 [time] 后才能再次使用 [item]
 ㅤ

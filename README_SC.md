@@ -154,13 +154,13 @@
    > _详细的功能来源于[官方Wiki](https://en.scpslgame.com/index.php?title=Main_Page)，可能有误或过时。_
 
    <p align="center">
-    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/SCP物品1.png?raw=true" alt="SCP物品1" width="49%">
-    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/SCP物品2.png?raw=true" alt="SCP物品2" width="49%">
+    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/SCP物品1.webp?raw=true" alt="SCP物品1" width="49%">
+    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/SCP物品2.webp?raw=true" alt="SCP物品2" width="49%">
    </p>
 
    <p align="center">
-    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/物品1.png?raw=true" alt="物品1" width="49%">
-    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/物品2.png?raw=true" alt="物品2" width="49%">
+    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/物品1.webp?raw=true" alt="物品1" width="49%">
+    <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/Features/物品2.webp?raw=true" alt="物品2" width="49%">
    </p>
 
    <p align="center">

@@ -21,9 +21,9 @@
       src="https://img.shields.io/badge/stable-4.2.2 | 14.2.x-3F7ED4?style=for-the-badge"
     />
   </a>
-  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/dev5.0.0g">
+  <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/tag/dev5.0.0h">
     <img
-      src="https://img.shields.io/badge/dev-5.0.0 G | beta 15.0-FFCB33?style=for-the-badge"
+      src="https://img.shields.io/badge/dev-5.0.0 H | beta 15.0-FFCB33?style=for-the-badge"
     />
   </a>
     <a href="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/issues">
@@ -204,7 +204,7 @@
   
    [**STABLE 4.2.2 - 14.2.x**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/stable4.2.2/zh_tc_bykoumei_4.2.2_14.2.x.zip)
 
-   [**DEV 5.0.0 G - Bata 15.0**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/dev5.0.0g/zh_tc_bykoumei_dev5.0.0g_b15.0.zip)
+   [**DEV 5.0.0 H - Bata 15.0**](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/releases/download/dev5.0.0h/zh_tc_bykoumei_dev5.0.0h_b15.0.zip)
 
 <br>
 
@@ -236,7 +236,7 @@ https://x.com/nanaironokabi/status/2053402156733243837
 
 [![Contributors](https://contrib.rocks/image?repo=KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou)](https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/graphs/contributors)
 
-_10/12/26_  
+_15/12/26_  
 _By Koumei Kyuushou_
 
 <br clear="all" />

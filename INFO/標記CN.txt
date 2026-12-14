@@ -119,7 +119,8 @@ HumanBio
 📝IngameMenu
       15版本遊戲內暫停介面以及退出伺服器彈窗。
       把size刪了，彈窗標題加粗。
-      上次修改：DEV 5.0.0 F
+      詢問改成離開伺服器。
+      上次修改：DEV 5.0.0 H
 
 📝Intercom
       廣播面板文本，有修改。
@@ -256,8 +257,8 @@ SCP1507_HUD
       上次修改：DEV5.0.0C
 
 📝ServerMenu
-      PLAY介面，有修改。下方倆按鈕漢字加粗。
-      上次修改：DEV5.0.0E
+      PLAY介面，有修改。視覺優化。
+      上次修改：DEV5.0.0H
 
 📝SettingsCategories
       設定選項標籤，有修改。

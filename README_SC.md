@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Assets/logo/kosuzulogoT.png" alt="logo" width="400">
+  <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/logo/%E6%96%B0_%E5%B8%B6%E5%BA%95_%E5%9C%93%E8%A7%92.png" alt="logo" width="400">
 </p>
 
 <h1 align="center">KOUMEI的中文自定义翻译文件</h1>
@@ -265,7 +265,7 @@ _By Koumei Kyuushou_
 > 
 > 若权利人认为本项目所使用的任何素材涉及侵权或其他权利问题，请通过电子邮件联系项目维护者（koumeikyuushou@gmail.com）。收到相关通知后，将移除或处理相关素材。
 
-> 本项目 LOGO 中所使用的本居小铃图像素材源自 4rion 的创作：https://booth.pm/ja/items/8356963
+> 本项目 LOGO 中所使用的本居小铃图像素材源自 うぃす 的创作：https://www.pixiv.net/artworks/100787710
 > 
 > 若权利人认为本项目所使用的任何素材涉及侵权或其他权利问题，请通过电子邮件联系项目维护者（koumeikyuushou@gmail.com）。收到相关通知后，将移除或处理相关素材。
 
@@ -275,7 +275,7 @@ _By Koumei Kyuushou_
 > 
 > If any rights holder believes that any material used in this project infringes upon their rights or raises any other rights-related concerns, please contact the project maintainer via email (koumeikyuushou@gmail.com). Upon receipt of such a notice, the relevant material will be removed or otherwise dealt with.
 
-> The image of Kosuzu Motoori used in this project's LOGO originates from a creation by 4rion: https://booth.pm/ja/items/8356963
+> The image of Kosuzu Motoori used in this project's LOGO originates from a creation by うぃす: https://www.pixiv.net/artworks/100787710
 > 
 > If any rights holder believes that any material used in this project infringes upon their rights or raises any other rights-related concerns, please contact the project maintainer via email (koumeikyuushou@gmail.com). Upon receipt of such a notice, the relevant material will be removed or otherwise dealt with.
 
@@ -285,7 +285,7 @@ _By Koumei Kyuushou_
 > 
 > 本プロジェクトで使用している素材について、権利者の方が権利侵害またはその他の権利上の問題があると判断された場合は、プロジェクトの管理者までメール（koumeikyuushou@gmail.com）にてご連絡ください。ご連絡をいただいた後、該当する素材を削除するなど、適切に対応いたします。
 
-> 本プロジェクトの LOGO に使用している本居小鈴の画像素材は、4rion 氏の作品に由来します：https://booth.pm/ja/items/8356963
+> 本プロジェクトの LOGO に使用している本居小鈴の画像素材は、うぃす 氏の作品に由来します：https://www.pixiv.net/artworks/100787710
 > 
 > 本プロジェクトで使用している素材について、権利者の方が権利侵害またはその他の権利上の問題があると判断された場合は、プロジェクトの管理者までメール（koumeikyuushou@gmail.com）にてご連絡ください。ご連絡をいただいた後、該当する素材を削除するなど、適切に対応いたします。
 
@@ -295,6 +295,6 @@ _By Koumei Kyuushou_
 > 
 > 본 프로젝트에서 사용된 자료와 관련하여 권리자가 저작권 침해 또는 기타 권리 관련 문제가 있다고 판단하시는 경우, 이메일(koumeikyuushou@gmail.com)을 통해 프로젝트 관리자에게 연락해 주시기 바랍니다. 관련 통보를 받은 후 해당 자료를 삭제하거나 기타 적절한 조치를 취하겠습니다.
 
-> 본 프로젝트 LOGO에 사용된 모토오리 코스즈의 이미지 소재는 4rion의 작품에서 비롯되었습니다: https://booth.pm/ja/items/8356963
+> 본 프로젝트 LOGO에 사용된 모토오리 코스즈의 이미지 소재는 うぃす의 작품에서 비롯되었습니다: https://www.pixiv.net/artworks/100787710
 > 
 > 본 프로젝트에서 사용된 자료와 관련하여 권리자가 저작권 침해 또는 기타 권리 관련 문제가 있다고 판단하시는 경우, 이메일(koumeikyuushou@gmail.com)을 통해 프로젝트 관리자에게 연락해 주시기 바랍니다. 관련 통보를 받은 후 해당 자료를 삭제하거나 기타 적절한 조치를 취하겠습니다.

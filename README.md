@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/logo/%E6%96%B0_%E5%B8%B6%E5%BA%95_%E5%9C%93%E8%A7%92.png" alt="logo" width="400">
+  <img src="https://github.com/KoumeiKyuushou/SCP-SL-Custom-Chinese-Translation-Files-by-Koumei-Kyuushou/blob/stable/Assets/logo/%E6%96%B0_%E5%B8%B6%E5%BA%95_%E5%9C%93%E8%A7%92" alt="logo" width="400">
 </p>
 
 <h1 align="center">KOUMEI的中文客製化翻譯文件</h1>
